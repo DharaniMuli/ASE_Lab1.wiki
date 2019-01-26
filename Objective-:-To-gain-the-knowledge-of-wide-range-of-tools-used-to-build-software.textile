@@ -20,6 +20,7 @@ Latest News: From January 2019 GitHub is offering unlimited private repository t
 
 B.) GitHub Features:
 * Source Code management
+* Clone 
 * Issue Tracking
 * Wikis
 * Email Notifications
@@ -64,8 +65,12 @@ B.) ZenHub Features:
 * Multi Repo Tasks Boards
 * Create and Manage  product Backlogs
 * Create and Manage ToDo Lists
-* Graphs and Charts
+* Report Management
 * Time Estimations
 * Kanban Boards
+* Create and Manage Issues
+
+C.) Install ZenHub
+
 
 
