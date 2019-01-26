@@ -1,0 +1,71 @@
+In our lab-1 lets learn the installation process and overview of below mentioned tools
+1. GitHub
+2. ZenHub
+3. Creately 
+4. JetBrains WebStroms
+5. Brackets IDE's
+6. Ionic  
+7. Node/NPM
+
+# **GitHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
+ 
+A.) Introduction To GitHub
+
+Founded: 2008
+Employees: 800
+Headquarters : San Francisco, California, U.S.
+Users : 31 million+
+Written in : Ruby
+Latest News: From January 2019 GitHub is offering unlimited private repository to all the plans including free accounts.
+
+B.) GitHub Features:
+* Source Code management
+* Issue Tracking
+* Wikis
+* Email Notifications
+* Project Management
+* Integration
+* Team Management
+* Social Coding
+* Documentation
+* Code Hosting
+
+
+C.) Sing Up for GitHub
+
+Steps:
+1. Create GitHub account by providing required information
+2. Verify Email address given while creating an account
+
+This is how your account once you signed in:
+
+
+Image
+
+
+D.) Installation of Git Hub-Desktop Version
+
+Steps:
+1. Download GitHub Desktop version depending on your OS 
+2. Install  and Run GitHub
+
+Note: You should have 64 bit operating system to run GitHub desktop version
+
+Here is the GitHub Desktop version
+
+Image
+
+
+# **ZenHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
+ 
+A.) Introduction To GitHub: ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
+
+B.) ZenHub Features:
+* Multi Repo Tasks Boards
+* Create and Manage  product Backlogs
+* Create and Manage ToDo Lists
+* Graphs and Charts
+* Time Estimations
+* Kanban Boards
+
+
