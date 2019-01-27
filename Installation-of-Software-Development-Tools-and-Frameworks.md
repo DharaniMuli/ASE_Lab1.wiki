@@ -39,7 +39,7 @@ Steps:
 1. Create a GitHub account by providing required information
 2. Verify Email address given while creating an account
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-WEB.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-WEB.png)
 
 #### D) Steps to Installation of GitHub - Desktop Version
 
@@ -48,7 +48,7 @@ Steps:
 
 Note: You should have 64-bit operating system to run GitHub desktop version
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-DESKTOP.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-DESKTOP.png)
 
 
 ***
@@ -74,7 +74,7 @@ Note: You should have 64-bit operating system to run GitHub desktop version
 
 On successful completion of these steps, you can view ZenHub as a separate tab under your GitHub repository.
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/ZENHUB.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/ZENHUB.png)
 
 
 ***
@@ -107,7 +107,7 @@ Steps:
 5. Login and start working with Creately
 
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/CREATELY.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/CREATELY.png)
 
 ***
 
@@ -139,7 +139,7 @@ Refer the link for more information: https://www.jetbrains.com/webstorm/
 
 Tip!! Use student account to log in to JetBrains which provides a 1-year subscription for free.
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/WEBSTORM.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/WEBSTORM.png)
 
 ***
 
@@ -164,7 +164,7 @@ Tip!! Use student account to log in to JetBrains which provides a 1-year subscri
 4) ionic Framework Code Hinting
 5) Simple JS Code Hint
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/BRACKETS_EXTENSIONS.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/BRACKETS_EXTENSIONS.png)
 
 
 ***
@@ -182,7 +182,7 @@ Tip!! Use student account to log in to JetBrains which provides a 1-year subscri
 2. Install the downloaded .exe file
 3. Once installation is done, we are ready to use 
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/AndroidStudio.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/AndroidStudio.png)
 
 ***
 
@@ -199,7 +199,7 @@ Tip!! Use student account to log in to JetBrains which provides a 1-year subscri
 2. Start installing .exe file of node.js
 3. Once the installation is done we are ready to use node.js
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/Node.js.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/Node.js.png)
 
 ***
 
@@ -211,4 +211,4 @@ Tip!! Use student account to log in to JetBrains which provides a 1-year subscri
                npm install -g Cordova ionic
     2. The required packages will be downloaded automatically.
 
-!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/Ionic.png!
+![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/Ionic.png)
