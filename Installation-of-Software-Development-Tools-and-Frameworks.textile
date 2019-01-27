@@ -1,4 +1,4 @@
-In this tutorial lets understand the installation process and brief intro for the cutting edge technologies in use in today's IT world.
+In this tutorial lets understand the overview and installation process for the cutting edge technologies in use in today's IT world.
 1. GitHub
 2. ZenHub
 3. Creately 
