@@ -8,6 +8,7 @@ In this tutorial lets understand the installation process and brief intro for th
 7. Node.js
 8. Ionic
 
+
 1. # **GitHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
  
 A) Introduction To GitHub
@@ -145,6 +146,15 @@ B) Installation Steps:
 2. Double click on .exe file (from downloads) then IDE will start installing
 3. Once installation is done, we are ready to use Brackets IDE
 
+C) Other extensions to be added for better development experience:
+1) AngularJS  Code Hints 
+2) Angular  JS for Brackets 
+3) ionic-brackets
+4) ionic Framework Code Hinting
+5) Simple JS Code Hint
+
+
+Image
 
 6. # **Android Studio**: Android Studio is a tool helps us to build android apps
 
@@ -158,6 +168,7 @@ B) Installation Steps:
 2. Install the downloaded .exe file
 3. Once installation is done, we are ready to use 
 
+Image
 
 7. Node.js: 
 Node.js is an open-source JavaScript run time environment. 
