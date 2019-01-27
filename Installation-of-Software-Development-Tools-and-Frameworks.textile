@@ -19,6 +19,7 @@ Written in: Ruby
 Latest News: From January 2019 GitHub is offering unlimited private repository to all the plans including free accounts.
 
 h4. B) GitHub Features:
+
 * Source Code management
 * Clone 
 * Issue Tracking
@@ -50,9 +51,12 @@ Note: You should have 64-bit operating system to run GitHub desktop version
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-DESKTOP.png!
 
 
+***
+
 h3. 2) ZenHub: ZenHub is an Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
  
 h4. A) ZenHub Features:
+
 * Multi Repo Tasks Boards
 * Create and Manage  Product Backlogs
 * Create and Manage ToDo Lists
@@ -72,6 +76,9 @@ On successful completion of these steps, you can view ZenHub as a separate tab u
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/ZENHUB.png!
 
+
+***
+
 h3. 3) Creately: Creately is a powerful online/desktop/mobile application used to create diagrams, flows, and mockups in a very fast and efficient manner.
 
 Trusted Users: NASA, eBay, Paypal, National Geographic and Amazon
@@ -81,6 +88,7 @@ Awards and Accolades:
 * Creately was nominated as one of the best RIA applications in the world by users and readers of O'Reilly RIA website.
 
 h4. A) Creately Features:
+
 * Easy to draw
 * Smart Shapes and connectors
 * Real-time Collaboration with the team
@@ -91,6 +99,7 @@ h4. A) Creately Features:
 h4. B) Signup Creately:
 
 Steps:
+
 1. Search for create website on the browser 
 2. Click on Sign up
 3. Fill all the required details
@@ -100,15 +109,19 @@ Steps:
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/CREATELY.png!
 
+***
+
 h3. 4) JetBrain Webstorm: It is a cross-platform IDE for Web, Server, Mobile, Desktop applications development.
 
 h4. A) Introduction : 
+
     WebStorm is a cross-platform IDE primarily for web, JavaScript and TypeScript development. 
     Founded: 2000
     Number of Employees: 700 +
     Awards: Inforworld magazine "Technology of the Year Awards" in 2011 and 2015
 
 h4. B) WebStorm Features:
+
 *  Intelligent coding assistance
 *  Debugging
 *  Testing
@@ -128,9 +141,12 @@ Tip!! Use student account to log in to JetBrains which provides a 1-year subscri
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/WEBSTORM.png!
 
+***
+
 h3. 5) Brackets IDE: It is cross-platform source code editor for web development created by Adobe Systems. It is free and open source licensed IDE which is currently maintained on GitHub by Adobe.
 
 h4. A) Introduction
+
     Release: 2014
     Written in: HTML, CSS and JavaScript
    
@@ -141,6 +157,7 @@ h4. B) Installation Steps:
 3. Once the installation is done, we are ready to use Brackets IDE
 
 h4. C) Other extensions to be added to Brackets for better development experience:
+
 1) AngularJS  Code Hints 
 2) Angular  JS for Brackets 
 3) ionic-brackets
@@ -150,9 +167,12 @@ h4. C) Other extensions to be added to Brackets for better development experienc
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/BRACKETS_EXTENSIONS.png!
 
 
+***
+
 h3. 6) Android Studio: Android Studio is a tool helps us to build Android apps
 
 h4. A) Introduction:
+
   Released: 2013
   Written in: Java, Kotlin and C++
 
@@ -164,9 +184,12 @@ h4. B) Installation Steps:
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/AndroidStudio.png!
 
+***
+
 h3. 7) Node.js: Node.js is an open-source JavaScript run time environment. 
 
 h4. A) Introduction
+
    Release : 2009
    Written in: C, C++, JavaScript
 
@@ -178,9 +201,12 @@ h4. B) Installation Steps:
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/Node.js.png!
 
+***
+
 h3. 8) Ionic : Ionic is an open source software development kit for hybrid mobile app development.
 
 h4. Installation Steps:
+
     1. Enter the following command in command prompt
                npm install -g Cordova ionic
     2. The required packages will be downloaded automatically.
