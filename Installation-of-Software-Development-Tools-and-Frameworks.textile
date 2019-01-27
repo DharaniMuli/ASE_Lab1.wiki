@@ -165,7 +165,7 @@ B) Installation Steps:
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/AndroidStudio.png!
 
-7. Node.js: 
+7. **Node.js**: 
 Node.js is an open-source JavaScript run time environment. 
 A) Introduction
    Release : 2009
