@@ -38,8 +38,7 @@ Steps:
 1. Create GitHub account by providing required information
 2. Verify Email address given while creating an account
 
-Image
-
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-WEB.png!
 
 D) Installation of GitHub - Desktop Version
 
@@ -49,9 +48,7 @@ Steps:
 
 Note: You should have 64 bit operating system to run GitHub desktop version
 
-Image
-
-
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-DESKTOP.png!
 
 
 2. # **ZenHub** :ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
@@ -74,7 +71,7 @@ B) Install ZenHub:
 
 On successful completion of these steps you can view ZenHub as a separate tab under your GitHub repository.
 
-Image
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/ZENHUB.png!
 
 3. # **Creately**: Creately is powerful online/desktop/mobile application used to create diagrams, flows and mockups in a very fast and efficient manner.
 
@@ -104,7 +101,7 @@ Steps:
 5. Login and start working with creately
 
 
-Image
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/CREATELY.png!
 
 4. # **JetBrain Webstorm** : It is a cross platform IDE for Web, Server, Mobile, Desktop applications development.
 
@@ -132,7 +129,7 @@ C) Installation Steps:
 
 Tip!! Use student account to login to JetBrains which provides a 1 year subscription for free.
 
-D)Images 
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/WEBSTORM.png!
 
 5. # **Brackets IDE** : It is cross platform source code editor for web development created by Adobe systems.It is free and open source licensed IDE which is currently maintained on GitHub by Adobe.
 
@@ -146,7 +143,7 @@ B) Installation Steps:
 2. Double click on .exe file (from downloads) then IDE will start installing
 3. Once installation is done, we are ready to use Brackets IDE
 
-C) Other extensions to be added for better development experience:
+C) Other extensions to be added to Brackets for better development experience:
 1) AngularJS  Code Hints 
 2) Angular  JS for Brackets 
 3) ionic-brackets
