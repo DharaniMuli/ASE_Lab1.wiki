@@ -7,7 +7,7 @@ In our lab-1 lets learn the installation process and overview of below mentioned
 6. Ionic  
 7. Node/NPM
 
-# **GitHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
+1. # **GitHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
  
 A.) Introduction To GitHub
 
@@ -60,7 +60,7 @@ E.) Git Cloning
 
 
 
-# **ZenHub** :ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
+2. # **ZenHub** :ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
  
 A.) ZenHub Features:
 * Multi Repo Tasks Boards
@@ -114,7 +114,7 @@ Steps:
 
 Image
 
-# **JetBrain Webstorm** : It is a cross platform IDE for Web, Server, Mobile, Desktop applications development.
+4. # **JetBrain Webstorm** : It is a cross platform IDE for Web, Server, Mobile, Desktop applications development.
 
 A.) Introduction : 
   JetBrains Webstorm is one of product of JetBrains Company which is software developments company whose tools are used widely for software development and project managers.
@@ -141,7 +141,7 @@ Steps:
 
 D.)Images 
 
-# **Brackets IDE** : It is cross platform source code editor for web development created by Adobe systems.It is free and open source licensed IDE which is currently maintained on GitHub by Adobe 
+5. # **Brackets IDE** : It is cross platform source code editor for web development created by Adobe systems.It is free and open source licensed IDE which is currently maintained on GitHub by Adobe 
 
 A.) Introduction
     Initial Release: 2014
@@ -156,6 +156,6 @@ Steps:
 3. Once installation is done, we are ready to use Brackets IDE
 
 
-# **Android Studio**: Android Studio is a tool helps us to build android apps
+6. # **Android Studio**: Android Studio is a tool helps us to build android apps
 
 
