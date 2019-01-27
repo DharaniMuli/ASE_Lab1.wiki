@@ -56,12 +56,13 @@ Here is the GitHub Desktop version
 
 Image
 
+E.) Git Cloning
 
-# **ZenHub** :GitHub is a learn and share platform where we can work together to build software. It is web based hosting service for version control and source code management.
+
+
+# **ZenHub** :ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
  
-A.) Introduction To GitHub: ZenHub is a Agile Project Management service integrated with GitHub to provide Robust project management and development of better software projects.
-
-B.) ZenHub Features:
+A.) ZenHub Features:
 * Multi Repo Tasks Boards
 * Create and Manage  product Backlogs
 * Create and Manage ToDo Lists
@@ -70,7 +71,91 @@ B.) ZenHub Features:
 * Kanban Boards
 * Create and Manage Issues
 
-C.) Install ZenHub
+B.) Install ZenHub: It is a plug in which need to be added to our browser as an extension.
 
+Step:
+1. Go to ZenHub website and add "Zenhub to GitHub" extension
+2. Once it is done you can view extension added to you  browser (on the top right)
+3. Click on that icon and login using GitHub credentials 
+4. Once you login grant permission for ZenHub to access yout GitHub data.
+
+Once successfully completion all the above steps you can view ZenHub as a separate tab under your GitHub.
+
+Image
+
+3. # **Creately**: Creately is powerful online/desktop/mobile application used to create different kind of diagrams, flows and mockups very fast and efficiently.
+
+Trusted Users: NASA, Ebay, Paypal, National Geographic and Amazon
+Awards and Accolades:
+* Creately was ranked in top 10 web apps in Asia
+* Creately covered twice in German language magazine in 2010 and 2009.
+* Creately was nominated as one of the best RIA applications in the world by users and readers of O'Reilly RIA website
+and many more....
+
+
+
+A.) Creately Features:
+* Easy to draw
+* Smart Shapes and connectors
+* Real time Collaboration with the team
+* Thousands of high quality templates such as Flow charts and workflows, Wireframes and UI Mockups, Use Case Diagrams, 
+  gantt Charts, Infographics, Venn Diagrams, UML Diagrams, Business process models, mindmaps e.t.c
+* Works on online, Mobile and Desktop
+
+B.) Singup Creately:
+
+Steps:
+1. Search for creately website on the browser 
+2. Click on Sign up
+3. Fill all the required details
+4. Verify email id
+5. Login and start working with creately
+
+
+Image
+
+# **JetBrain Webstorm** : It is a cross platform IDE for Web, Server, Mobile, Desktop applications development.
+
+A.) Introduction : 
+  JetBrains Webstorm is one of product of JetBrains Company which is software developments company whose tools are used widely for software development and project managers.
+    Founded : 2000
+    Number of Employees: 700 +
+    Awards: Inforworld magazine "Technology of the year Awards" in 2011 and 2015
+
+B.) WebStorm Features:
+*  Intelligent coding assistance
+*  Debugging
+*  Testing
+*  Tracing and profiling
+*  Integration with other tools
+
+Refer the link for more information : https://www.jetbrains.com/webstorm/
+
+C.) Install JetBrain WebStorm
+
+Steps:
+1. Go to JetBrain WebStorm website and download the .exe file
+2. Once double click on .exe file (from downloads) then IDE will start installing
+3. Once installation is done we should activate WebStorm license by providing credentials.
+4. Once we login , we are ready to use the IDE
+
+D.)Images 
+
+# **Brackets IDE** : It is cross platform source code editor for web development created by Adobe systems.It is free and open source licensed IDE which is currently maintained on GitHub by Adobe 
+
+A.) Introduction
+    Initial Release: 2014
+    Stable  Release: 2018 (June)
+    Written in: HTML, CSS and JavaScript
+   
+B.) Installation process
+
+Steps:
+1. Go to Brackets IDE website and download exe file for installation
+2. Once double click on .exe file (from downloads) then IDE will start installing
+3. Once installation is done, we are ready to use Brackets IDE
+
+
+# **Android Studio**: Android Studio is a tool helps us to build android apps
 
 
