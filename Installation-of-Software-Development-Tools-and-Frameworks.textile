@@ -82,7 +82,6 @@ Awards and Accolades:
 * Creately was nominated as one of the best RIA applications in the world by users and readers of O'Reilly RIA website.
 
 
-
 A) Creately Features:
 * Easy to draw
 * Smart Shapes and connectors
@@ -150,8 +149,8 @@ C) Other extensions to be added to Brackets for better development experience:
 4) ionic Framework Code Hinting
 5) Simple JS Code Hint
 
+!https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/BRACKETS_EXTENSIONS.png!
 
-Image
 
 6. # **Android Studio**: Android Studio is a tool helps us to build android apps
 
