@@ -40,9 +40,8 @@ Steps:
 
 !https://raw.githubusercontent.com/DharaniMuli/ASE_Lab1/master/Images/GITHUB-WEB.png!
 
-D) Installation of GitHub - Desktop Version
+D) Steps to Installation of GitHub - Desktop Version
 
-Steps:
 1. Download GitHub Desktop version based on your OS 
 2. Install  and Run GitHub
 
@@ -62,7 +61,7 @@ A) ZenHub Features:
 * Kanban Boards
 * Create and Manage Issues
 
-B) Install ZenHub: 
+B) Installation Steps: 
 
 1. Go to ZenHub website and add "Zenhub to GitHub" extension to any of your browser
 2. Once it is done you can view extension added to you  browser (on the top right)
